@@ -1,0 +1,1 @@
+![изображение](https://github.com/xVasolx/Autotask/assets/135476446/b69efcf9-744d-4ac5-a469-ec71d7202f18)
